@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معلومات عن الأمن السيبراني</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            direction: rtl;
+            text-align: right;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .content {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .tool-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .tool-button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .tool-button:hover {
+            background-color: #0056b3;
+        }
+
+        .tool-info {
+            display: none;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin: 20px;
+            text-align: right;
+            background-color: #f9f9f9;
+        }
+        
+        footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <img src="IMG_5086.jpg" class="header-logo" style="width: 250px; height: auto;">
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">معلومات</a></li>
+                <li><a href="contact.html">تواصل</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<section class="content">
+    <h2>أدوات كالي لينكس</h2>
+    <!-- Buttons for each tool -->
+    <div class="tool-buttons">
+        <button class="tool-button" onclick="showToolInfo('exiftool')">ExifTool</button>
+        <button class="tool-button" onclick="showToolInfo('sqlmap')">SQLMap</button>
+        <button class="tool-button" onclick="showToolInfo('nmap')">Nmap</button>
+        <button class="tool-button" onclick="showToolInfo('john')">John the Ripper</button>
+        <button class="tool-button" onclick="showToolInfo('hydra')">Hydra</button>
+        <button class="tool-button" onclick="showToolInfo('aircrack-ng')">Aircrack-ng</button>
+        <button class="tool-button" onclick="showToolInfo('burpsuite')">Burp Suite</button>
+        <button class="tool-button" onclick="showToolInfo('metasploit')">Metasploit</button>
+        <button class="tool-button" onclick="showToolInfo('wireshark')">Wireshark</button>
+        <button class="tool-button" onclick="showToolInfo('nikto')">Nikto</button>
+        <button class="tool-button" onclick="showToolInfo('netcat')">Netcat</button>
+        <button class="tool-button" onclick="showToolInfo('ettercap')">Ettercap</button>
+    </div>
+
+    <!-- Information about each tool -->
+    <div id="exiftool" class="tool-info">
+        <h3>ExifTool</h3>
+        <img src="https://linux.how2shout.com/wp-content/uploads/2023/05/View-Metadata-usign-ExifTool.png" width="600px" height="400px" alt="ExifTool">
+        <p>ExifTool هو برنامج لقراءة وتحرير بيانات التعريف المخزنة في ملفات الصور. يُستخدم لتحليل البيانات الوصفية مثل نوع الكاميرا وموقع التقاط الصورة.</p>
+        <p><strong>أمثلة على الاستخدام:</strong></p>
+        <pre>exiftool image.jpg</pre>
+    </div>
+
+<div id="sqlmap" class="tool-info">
+    <h3>SQLMap</h3>
+    <img src="https://camo.githubusercontent.com/1d8ec8908329d4c9d32135297f8b24261c1dd0881129ba2f008c235bf94381a6/68747470733a2f2f7261772e6769746875622e636f6d2f77696b692f73716c6d617070726f6a6563742f73716c6d61702f696d616765732f73716c6d61705f73637265656e73686f742e706e67" width="600px" height="400px" alt="SQLMap">
+    <p>
+        <strong>SQLMap</strong> هي أداة مفتوحة المصدر تُستخدم لاكتشاف واستغلال ثغرات حقن SQL (SQL Injection) في تطبيقات الويب. 
+        تدعم الأداة العديد من قواعد البيانات مثل MySQL، PostgreSQL، Oracle، MSSQL، وغيرها، وتوفر خيارات لاستخراج البيانات الحساسة، تعديل قواعد البيانات، وحتى التحكم الكامل بالخوادم في بعض الحالات.
+    </p>
+    <p>
+        <strong>ميزات SQLMap:</strong>
+        <ul>
+            <li>الكشف التلقائي عن نوع قاعدة البيانات ونظام التشغيل.</li>
+            <li>دعم كامل لأنواع مختلفة من هجمات حقن SQL، بما في ذلك حقن Union-Based وError-Based وBoolean-Based وTime-Based.</li>
+            <li>إمكانية استخراج البيانات من الجداول أو قواعد البيانات.</li>
+            <li>تشغيل أوامر نظام التشغيل من خلال قاعدة البيانات (في حال وجود ثغرة).</li>
+            <li>دعم بروكسيات HTTP وتجاوز أنظمة WAF (Web Application Firewall).</li>
+        </ul>
+    </p>
+    <p><strong>أمثلة على الاستخدام:</strong></p>
+    <pre>
+# عرض قواعد البيانات المتوفرة
+sqlmap -u "http://example.com/vulnerable.php?id=1" --dbs
+
+# عرض الجداول في قاعدة بيانات محددة
+sqlmap -u "http://example.com/vulnerable.php?id=1" -D database_name --tables
+
+# استخراج بيانات جدول محدد
+sqlmap -u "http://example.com/vulnerable.php?id=1" -D database_name -T table_name --dump
+
+# فحص كامل دون تدخل يدوي
+sqlmap -u "http://example.com/vulnerable.php?id=1" --batch
+
+# تجاوز أنظمة WAF باستخدام وكيل
+sqlmap -u "http://example.com/vulnerable.php?id=1" --proxy "http://127.0.0.1:8080"
+
+# استغلال ثغرة للحصول على بيانات اعتماد تسجيل الدخول
+sqlmap -u "http://example.com/vulnerable.php?id=1" --passwords
+    </pre>
+    <p>
+        <strong>نصائح:</strong>
+        <ul>
+            <li>تأكد من الحصول على إذن قبل اختبار أي تطبيق ويب.</li>
+            <li>قم باستخدام الخيارات التفاعلية لفهم العملية خطوة بخطوة إذا كنت مبتدئًا.</li>
+            <li>استخدم خيار <code>--help</code> لاستعراض جميع الخيارات المتاحة.</li>
+        </ul>
+    </p>
+</div>
+
+
+<div id="nmap" class="tool-info">
+    <h3>Nmap</h3>
+    <img src="https://4554405.fs1.hubspotusercontent-na1.net/hubfs/4554405/Imported_Blog_Media/image1-1-Mar-12-2024-03-01-44-2422-PM.png" width="600px" height="400px" alt="Nmap">
+    <p>
+        <strong>Nmap</strong> (Network Mapper) هي أداة مفتوحة المصدر تُستخدم لمسح الشبكات واكتشاف الأجهزة والخدمات الموجودة عليها، 
+        بالإضافة إلى تحديد المنافذ المفتوحة وتقييم الثغرات الأمنية. تُعد Nmap أداة شائعة لدى مديري الأنظمة واختبار الاختراق.
+    </p>
+    <p>
+        <strong>ميزات Nmap:</strong>
+        <ul>
+            <li>اكتشاف الأجهزة النشطة في الشبكة.</li>
+            <li>تحديد الخدمات (مثل HTTP وSSH) التي تعمل على الأجهزة.</li>
+            <li>مسح المنافذ المفتوحة والمغلقة.</li>
+            <li>الكشف عن نظام التشغيل (OS Fingerprinting).</li>
+            <li>التعرف على الإصدارات الدقيقة للخدمات.</li>
+        </ul>
+    </p>
+    <p><strong>أمثلة على الاستخدام:</strong></p>
+    <pre>
+# فحص سريع لشبكة محلية
+nmap 192.168.1.0/24
+
+# فحص منفصل لكل المنافذ واكتشاف الإصدارات
+nmap -sV -p 1-65535 target.com
+
+# التعرف على نظام التشغيل والخدمات المفتوحة
+nmap -O target.com
+
+# فحص بدون إرسال Ping (لتجاوز الفلاتر)
+nmap -Pn target.com
+
+# حفظ النتائج بصيغة XML
+nmap -oX scan_results.xml target.com
+    </pre>
+    <p>
+        <strong>خيارات رئيسية:</strong>
+        <ul>
+            <li><code>-sS</code>: فحص TCP سريع (SYN Scan).</li>
+            <li><code>-sV</code>: اكتشاف الإصدارات.</li>
+            <li><code>-O</code>: التعرف على نظام التشغيل.</li>
+            <li><code>-Pn</code>: تجاوز فحص Ping.</li>
+            <li><code>-oX</code>: حفظ النتائج بصيغة XML.</li>
+        </ul>
+    </p>
+</div>
+
+<div id="john" class="tool-info">
+    <h3>John the Ripper</h3>
+    <img src="https://assets.esecurityplanet.com/uploads/2019/10/John-The-Ripper.png" width="600px" height="400px" alt="John the Ripper">
+    <p>
+        <strong>John the Ripper</strong> هي أداة مفتوحة المصدر تُستخدم لاختبار قوة كلمات المرور من خلال كسرها. 
+        تعتمد على تقنيات مثل القوة الغاشمة (Brute Force) وهجمات القاموس (Dictionary Attacks)، 
+        وتُستخدم من قبل مختبري الاختراق ومديري الأنظمة للتأكد من أمان كلمات المرور.
+    </p>
+    <p>
+        <strong>ميزات John the Ripper:</strong>
+        <ul>
+            <li>دعم العديد من أنواع التجزئة (Hashes) مثل MD5، SHA1، NTLM، وغيرها.</li>
+            <li>إمكانية تخصيص القواميس والقواعد لتحسين الأداء.</li>
+            <li>يدعم العديد من أنظمة التشغيل، مثل Linux، macOS، وWindows.</li>
+            <li>قابل للتكامل مع أدوات أخرى لتحليل كلمات المرور.</li>
+        </ul>
+    </p>
+    <p><strong>أمثلة على الاستخدام:</strong></p>
+    <pre>
+# كسر كلمة المرور باستخدام ملف تجزئة:
+john hash.txt
+
+# توليد قائمة كلمات مرور (Wordlist) بناءً على الأنماط:
+john --wordlist=custom_list.txt hash.txt
+
+# فحص التجزئة لمعرفة نوعها:
+john --show hash.txt
+
+# استئناف عملية كسر كلمات المرور بعد توقف:
+john --restore
+    </pre>
+</div>
+
+
+<div id="hydra" class="tool-info">
+    <h3>Hydra</h3>
+    <img src="https://media.licdn.com/dms/image/C4D12AQEgLLb0IlYT6g/article-cover_image-shrink_600_2000/0/1542118281860?e=2147483647&v=beta&t=E_TorlTIh2upE3wdsgUeYGCjyF-Rw_ZnTGsPpBmySCI" width="600px" height="400px" alt="Hydra">
+    <p>
+        <strong>Hydra</strong> هي أداة قوية ومتعددة الاستخدامات تُستخدم لاختبار كلمات المرور باستخدام هجمات القوة الغاشمة 
+        (Brute Force) على العديد من البروتوكولات والخدمات. تُعتبر من الأدوات الأساسية لمختبري الاختراق ومديري الأنظمة.
+    </p>
+    <p>
+        <strong>ميزات Hydra:</strong>
+        <ul>
+            <li>دعم العديد من البروتوكولات مثل SSH، HTTP، FTP، Telnet، MySQL، RDP، وغيرها.</li>
+            <li>إمكانية استخدام قوائم مستخدمين وكلمات مرور مخصصة.</li>
+            <li>دعم هجمات التخمين المتوازي لتحسين الأداء.</li>
+            <li>مرونة عالية في إعداد الخيارات والبروكسيات.</li>
+        </ul>
+    </p>
+    <p><strong>أمثلة على الاستخدام:</strong></p>
+    <pre>
+# تخمين كلمة المرور لحساب SSH
+hydra -l admin -P passwords.txt ssh://target.com
+
+# تخمين كلمة المرور لحساب HTTP
+hydra -l admin -P passwords.txt http-get://target.com/login
+
+# تخمين كلمة مرور باستخدام قائمة مستخدمين وكلمات مرور
+hydra -L users.txt -P passwords.txt ftp://target.com
+
+# تحديد عدد المحاولات المتوازية
+hydra -l admin -P passwords.txt -t 4 ssh://target.com
+    </pre>
+    <p>
+        <strong>نصائح:</strong>
+        <ul>
+            <li>تأكد من الحصول على إذن قبل اختبار أي خدمة.</li>
+            <li>استخدم خيارات التخصيص مثل <code>-t</code> و<code>-w</code> لتحسين الأداء.</li>
+            <li>احرص على تحديث قوائم كلمات المرور للحصول على نتائج أدق.</li>
+        </ul>
+    </p>
+</div>
+
+<div id="aircrack-ng" class="tool-info">
+    <h3>Aircrack-ng</h3>
+    <img src="https://www.researchgate.net/publication/327563071/figure/fig1/AS:669478824202256@1536627598638/Aircrack-ngs-command-list.ppm" width="600px" height="400px" alt="Aircrack-ng">
+    <p>
+        <strong>Aircrack-ng</strong> هي مجموعة أدوات قوية لتحليل الشبكات اللاسلكية واختبار حمايتها. 
+        تُستخدم لاختبار تشفير الشبكات اللاسلكية (مثل WEP وWPA/WPA2)، وجمع الحزم، وكسر كلمات مرور الشبكات.
+    </p>
+    <p>
+        <strong>ميزات Aircrack-ng:</strong>
+        <ul>
+            <li>جمع حزم البيانات وتحليلها.</li>
+            <li>كسر التشفير لأنظمة WEP وWPA/WPA2 باستخدام هجمات القاموس.</li>
+            <li>فحص نقاط الوصول اللاسلكية لتحديد إعدادات الأمان.</li>
+            <li>إجراء هجمات إعادة إرسال (Replay Attacks) وهجمات قطع الاتصال (Deauthentication).</li>
+        </ul>
+    </p>
+    <p><strong>أمثلة على الاستخدام:</strong></p>
+    <pre>
+# كسر كلمة مرور شبكة باستخدام ملف الحزم وقاموس:
+aircrack-ng -w wordlist.txt -b BSSID capture.cap
+
+# وضع كرت الشبكة اللاسلكية في وضع المراقبة:
+airmon-ng start wlan0
+
+# جمع الحزم من شبكة معينة:
+airodump-ng -c CHANNEL --bssid BSSID -w output wlan0
+    </pre>
+</div>
+
+
+<div id="burpsuite" class="tool-info">
+    <h3>Burp Suite</h3>
+    <img src="https://cdn.thenewstack.io/media/2023/11/a646bb43-burp7.jpg" width="600px" height="400px" alt="Burp Suite">
+    <p>
+        <strong>Burp Suite</strong> هي أداة شاملة لاختبار أمان تطبيقات الويب، تُستخدم على نطاق واسع من قبل مختبري الاختراق (Penetration Testers) والباحثين الأمنيين. 
+        تقدم ميزات متعددة لتحليل حركة مرور الويب، اكتشاف الثغرات الأمنية، وإجراء الهجمات المحاكية.
+    </p>
+    <p>
+        <strong>ميزات Burp Suite:</strong>
+        <ul>
+            <li>اعتراض وتحليل طلبات HTTP/HTTPS باستخدام Proxy.</li>
+            <li>إجراء هجمات مثل هجمات الحقن (SQL Injection) وهجمات XSS.</li>
+            <li>مسح شامل لتطبيقات الويب للكشف عن الثغرات.</li>
+            <li>واجهة مستخدم متقدمة وسهلة الاستخدام مع أدوات متكاملة مثل Repeater وIntruder وScanner.</li>
+            <li>إمكانية تخصيص الإضافات باستخدام لغة Python (BApps).</li>
+        </ul>
+    </p>
+    <p><strong>أمثلة على الاستخدام:</strong></p>
+    <pre>
+# تشغيل Burp Suite واعتراض حركة المرور باستخدام متصفح معدّل.
+# استخدام أداة Repeater لتحليل الطلبات يدويًا.
+# تكوين Burp Scanner لإجراء مسح شامل لتطبيق ويب.
+    </pre>
+</div>
+
+<div id="metasploit" class="tool-info">
+    <h3>Metasploit</h3>
+    <img src="https://media.licdn.com/dms/image/v2/C4D12AQGydqaDN63IBw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1648390264959?e=2147483647&v=beta&t=ecIFvIxptx9iiD8qBjWOEfGOfZY6rUSqs4H0NmFw7fo" width="600px" height="400px" alt="Metasploit">
+    <p>
+        Metasploit هو إطار عمل قوي وشائع لاختبار الاختراق، يساعد المحترفين الأمنيين في اكتشاف نقاط الضعف واستخدام الثغرات الأمنية بشكل أخلاقي. 
+        يُستخدم على نطاق واسع في مجال الأمن السيبراني لإجراء الاختبارات الأمنية وتحليل الثغرات.
+    </p>
+    <p><strong>مميزات Metasploit:</strong></p>
+    <ul>
+        <li>إجراء اختبارات الاختراق الشاملة.</li>
+        <li>توفر قاعدة بيانات ضخمة من الثغرات والاستغلالات.</li>
+        <li>سهولة التوافق مع أدوات أخرى مثل Nmap وWireshark.</li>
+    </ul>
+    <p><strong>أمثلة على الاستخدام:</strong></p>
+    <pre>msfconsole</pre>
+    <p><strong>الأوامر الأكثر شيوعًا في Metasploit:</strong></p>
+    <ul>
+        <li><code>search exploit_name</code> - البحث عن ثغرات أو استغلالات في قاعدة البيانات.</li>
+        <li><code>use exploit/path</code> - اختيار استغلال معين للعمل عليه.</li>
+        <li><code>show options</code> - عرض الخيارات القابلة للتكوين للاستغلال المحدد.</li>
+        <li><code>set RHOST target_ip</code> - تحديد عنوان IP للجهاز المستهدف.</li>
+        <li><code>set LHOST local_ip</code> - تحديد عنوان IP المحلي للمهاجم.</li>
+        <li><code>exploit</code> - تشغيل الاستغلال ضد الهدف.</li>
+        <li><code>sessions -i session_id</code> - التفاعل مع جلسة مفتوحة.</li>
+        <li><code>exit</code> - الخروج من واجهة Metasploit.</li>
+    </ul>
+    <p><strong>نصيحة:</strong> تأكد دائمًا من استخدام Metasploit بشكل قانوني وأخلاقي وضمن إذن مسبق من أصحاب الأنظمة المستهدفة.</p>
+</div>
+
+
+
+
+<div id="wireshark" class="tool-info">
+    <h3>Wireshark</h3>
+    <img src="https://www.techtarget.com/rms/onlineimages/screenshot_tutorial_wireshark_oui_console-f_mobile.jpg" width="600px" height="400px" alt="Wireshark">
+    <p>
+        <strong>Wireshark</strong> هي أداة مفتوحة المصدر لتحليل بروتوكولات الشبكة والتقاط الحزم. 
+        تُستخدم لتشخيص مشكلات الشبكات، تحليل الحزم، وفهم حركة البيانات في الشبكات المحلية (LAN) والشبكات الواسعة (WAN).
+    </p>
+    <p>
+        <strong>ميزات Wireshark:</strong>
+        <ul>
+            <li>التقاط الحزم في الوقت الفعلي من الشبكة وتحليلها.</li>
+            <li>دعم العديد من البروتوكولات مثل TCP، UDP، HTTP، DNS، وغيرها.</li>
+            <li>واجهة رسومية سهلة الاستخدام لعرض وتحليل حركة المرور.</li>
+            <li>إمكانية تصفية البيانات لعرض الحزم ذات الأهمية فقط.</li>
+            <li>تصدير وتحليل الحزم للاستخدام في وقت لاحق.</li>
+        </ul>
+    </p>
+    <p><strong>أمثلة على الاستخدام:</strong></p>
+    <pre>
+# تشغيل Wireshark لالتقاط وتحليل حركة المرور على واجهة معينة
+- افتح البرنامج وحدد الواجهة (Interface) لبدء الالتقاط.
+- استخدم الفلاتر (Filters) مثل "http" لعرض حركة HTTP فقط.
+    </pre>
+</div>
+
+
+<div id="nikto" class="tool-info">
+    <h3>Nikto</h3>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c2/Nikto2.png" width="600px" height="400px" alt="Nikto">
+    <p>
+        <strong>Nikto</strong> هي أداة مفتوحة المصدر تُستخدم لتحليل أمان خوادم الويب. 
+        تقوم بفحص الخوادم لاكتشاف التكوينات الضعيفة، الملفات الحساسة، الثغرات الأمنية، والإصدارات القديمة من البرامج.
+    </p>
+    <p>
+        <strong>ميزات Nikto:</strong>
+        <ul>
+            <li>اكتشاف الإعدادات السيئة مثل الملفات الافتراضية وصفحات الخطأ.</li>
+            <li>التعرف على البرامج المثبتة وتحديد الإصدارات الضعيفة.</li>
+            <li>دعم العديد من خوادم الويب مثل Apache وNginx وIIS.</li>
+            <li>إجراء الفحص الشامل للثغرات الأمنية دون الحاجة إلى تعديلات معقدة.</li>
+            <li>مرونة في تخصيص الفحص باستخدام معلمات إضافية.</li>
+        </ul>
+    </p>
+    <p><strong>أمثلة على الاستخدام:</strong></p>
+    <pre>
+# فحص خادم ويب أساسي:
+nikto -h http://target.com
+
+# فحص خادم باستخدام منفذ معين:
+nikto -h http://target.com -p 8080
+
+# حفظ تقرير الفحص في ملف:
+nikto -h http://target.com -o report.html -Format html
+    </pre>
+</div>
+
+
+<div id="netcat" class="tool-info">
+    <h3>Netcat</h3>
+    <img src="https://media.geeksforgeeks.org/wp-content/uploads/20200505144617/Port-Scanning-Using-Netcat-Command-in-Linux.png" width="600px" height="400px" alt="Netcat">
+    <p>
+        <strong>Netcat</strong>، والمعروفة اختصارًا بـ **nc**، هي أداة متعددة الاستخدامات للتعامل مع الشبكات. 
+        تُستخدم لإنشاء الاتصالات، إرسال البيانات، فتح المنافذ، ومسح الشبكات. تُعد أداة أساسية للمختبرين الأمنيين ومسؤولي الشبكات.
+    </p>
+    <p>
+        <strong>ميزات Netcat:</strong>
+        <ul>
+            <li>فتح اتصالات TCP وUDP.</li>
+            <li>استخدامها كخادم أو عميل لنقل البيانات.</li>
+            <li>إجراء مسح المنافذ واختبار الوصولية.</li>
+            <li>دعم التشفير والبروكسيات لجعل الاتصالات أكثر أمانًا.</li>
+            <li>سهولة الاستخدام مع العديد من البروتوكولات والتطبيقات.</li>
+        </ul>
+    </p>
+    <p><strong>أمثلة على الاستخدام:</strong></p>
+    <pre>
+# فتح منفذ للاستماع:
+nc -lvp 4444
+
+# إرسال ملف بين جهازين:
+nc -w 3 target.com 4444 < file.txt
+
+# فحص المنافذ المفتوحة:
+nc -zv target.com 1-1000
+    </pre>
+</div>
+
+
+<div id="ettercap" class="tool-info">
+    <h3>Ettercap</h3>
+    <img src="https://spy-soft.net/wp-content/uploads/ettercap-3.webp" width="600px" height="400px" alt="Ettercap">
+    <p>
+        <strong>Ettercap</strong> هي أداة قوية تُستخدم لتنفيذ هجمات man-in-the-middle (MITM) على الشبكات. 
+        تتيح للمهاجم اعتراض وتحليل حركة المرور بين جهازيْن في الشبكة، مما يجعلها أداة فعالة لاختبار أمان الشبكات.
+    </p>
+    <p>
+        <strong>ميزات Ettercap:</strong>
+        <ul>
+            <li>دعم هجمات MITM عبر شبكات Ethernet وWi-Fi.</li>
+            <li>اعتراض وتحليل الحزم المرسلة بين الأجهزة.</li>
+            <li>إعادة توجيه الحزم وتعديل البيانات المرسلة (مثل تغيير كلمات المرور).</li>
+            <li>إمكانية استخدام واجهة رسومية أو سطر الأوامر حسب الحاجة.</li>
+            <li>دعم الفحص التفاعلي للشبكة والكشف عن الأجهزة المتصلة.</li>
+            <li>إجراء هجمات ARP spoofing لإخفاء الهوية أو تغيير عنوان MAC.</li>
+            <li>دعم فحص الشبكة واكتشاف نقاط الضعف الأمنية في البروتوكولات المختلفة مثل HTTP وFTP.</li>
+        </ul>
+    </p>
+    <p><strong>أمثلة على الاستخدام:</strong></p>
+    <pre>
+# فتح واجهة رسومية لاستخدام Ettercap:
+ettercap -G
+
+# تنفيذ هجوم MITM بين جهازين في الشبكة:
+ettercap -T -q -M arp:remote /target1/ip// /target2/ip//
+    </pre>
+</div>
+
+</section>
+
+    <footer>
+        <p>© 2024 جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script>
+        function showToolInfo(toolId) {
+            // Hide all tool information sections
+            var toolInfos = document.querySelectorAll('.tool-info');
+            toolInfos.forEach(function(toolInfo) {
+                toolInfo.style.display = 'none';
+            });
+
+            // Show the clicked tool's information
+            var selectedToolInfo = document.getElementById(toolId);
+            if (selectedToolInfo) {
+                selectedToolInfo.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>
